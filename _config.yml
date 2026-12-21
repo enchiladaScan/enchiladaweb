@@ -1,1 +1,292 @@
-IyAtLS0gSWRlbnRpZGFkIGRlbCBzaXRpbyAtLS0KdGl0bGU6ICJFbmNoaWxhZGFXRUIiCmRlc2NyaXB0aW9uOiAiUGFnaW5hIGRlIEVuY2hpbGFkYU5vU2VrYWkiCnVybDogImh0dHBzOi8vZW5jaGlsYWRhU2Nhbi5naXRodWIuaW8iCmJhc2V1cmw6ICIvZW5jaGlsYWRhd2ViIgoKIyAtLS0gQnVpbGQgLyBNYXJrZG93biAtLS0KbWFya2Rvd246IGtyYW1kb3duCmtyYW1kb3duOgogIGlucHV0OiBHRk0KCiMgUMOhZ2luYXMgYm9uaXRhcyAoL3J1dGEvIGVuIHZleiBkZSAuaHRtbCkKcGVybWFsaW5rOiBwcmV0dHkKCiMgVGVtYSBxdWUgZXN0w6EgdXNhbmRvIEFjdGlvbnMKdGhlbWU6IGpla3lsbC10aGVtZS1wcmltZXIKCiMgUGx1Z2lucyBzb3BvcnRhZG9zIHBvciBHaXRIdWIgUGFnZXMgKG9wY2lvbmFsKQpwbHVnaW5zOgogIC0gamVreWxsLXNlby10YWcKICAtIGpla3lsbC1mZWVkCiAgLSBqZWt5bGwtc2l0ZW1hcAoKIyAtLS0gQ29sbGVjdGlvbnMgcGFyYSBsYXMgY2FycGV0YXMgZGUgc2VyaWVzIC0tLQpjb2xsZWN0aW9uczoKI2FjdGl2b3MKICBmdXRhcmktd2Etc2VrYWktdG8ta2FtaWF3YW5haToKICAgIG91dHB1dDogdHJ1ZQogICAgcGVybWFsaW5rOiAvZnV0YXJpLXdhLXNla2FpLXRvLWthbWlhd2FuYWkvOm5hbWUvCgogIG5vdmlhcy1jYW1iaWFudGVzOgogICAgb3V0cHV0OiB0cnVlCiAgICBwZXJtYWxpbms6IC9ub3ZpYXMtY2FtYmlhbnRlcy86bmFtZS8KCiAgZWwtMTA3LWZyZW50ZS1kZS1jYWJhbGxlcm9zLWNvbnRyYS1iZXN0aWFzLW1hZ2ljYXM6CiAgICBvdXRwdXQ6IHRydWUKICAgIHBlcm1hbGluazogL2VsLTEwNy1mcmVudGUtZGUtY2FiYWxsZXJvcy1jb250cmEtYmVzdGlhcy1tYWdpY2FzLzpuYW1lLwoKCiAgYW5pbWFsLXNpZ25hbDoKICAgIG91dHB1dDogdHJ1ZQogICAgcGVybWFsaW5rOiAvYW5pbWFsLXNpZ25hbC86bmFtZS8KICB3aXRjaHJpdjoKICAgIG91dHB1dDogdHJ1ZQogICAgcGVybWFsaW5rOiAvd2l0Y2hyaXYvOm5hbWUvCiAgZ29sZHNoaXA6CiAgICBvdXRwdXQ6IHRydWUKICAgIHBlcm1hbGluazogL2dvbGRzaGlwLzpuYW1lLwogICIxMDBub3ZpYXMiOiAgICAgICAgICAgICMgY2xhdmUgZW50cmUgY29taWxsYXMgcG9yIGVtcGV6YXIgY29uIG7Dum1lcm8KICAgIG91dHB1dDogdHJ1ZQogICAgcGVybWFsaW5rOiAvMTAwbm92aWFzLzpuYW1lLwogIG1lZ2FtaToKICAgIG91dHB1dDogdHJ1ZQogICAgcGVybWFsaW5rOiAvbWVnYW1pLW5vLWNhZmUvOm5hbWUvCiAgZHJlYW0tanVtYm8tZ2lybDoKICAgIG91dHB1dDogdHJ1ZQogICAgcGVybWFsaW5rOiAvZHJlYW0tanVtYm8tZ2lybC86bmFtZS8KICBvcmUtbm8taWNoaXp1LWphbWE6CiAgICBvdXRwdXQ6IHRydWUKICAgIHBlcm1hbGluazogL29yZS1uby1pY2hpenUtamFtYS86bmFtZS8KICBzaGlvcmktZXhwZXJpZW5jZToKICAgIG91dHB1dDogdHJ1ZQogICAgcGVybWFsaW5rOiAvc2hpb3JpLWV4cGVyaWVuY2UvOm5hbWUvCiAgaGF0b3JpLXRvLWZ1cnV0YToKICAgIG91dHB1dDogdHJ1ZQogICAgcGVybWFsaW5rOiAvaGF0b3JpLXRvLWZ1cnV0YS86bmFtZS8KICBpZG9sYXRyeToKICAgIG91dHB1dDogdHJ1ZQogICAgcGVybWFsaW5rOiAvaWRvbGF0cnkvOm5hbWUvCiAgdW1pbmU6CiAgICBvdXRwdXQ6IHRydWUKICAgIHBlcm1hbGluazogL3VtaW5lLzpuYW1lLwogIGVsZXZlbjoKICAgIG91dHB1dDogdHJ1ZQogICAgcGVybWFsaW5rOiAvZWxldmVuLzpuYW1lLwogIGhvcml6b246CiAgICBvdXRwdXQ6IHRydWUKICAgIHBlcm1hbGluazogL2hvcml6b24vOm5hbWUvCiAgbWFpZDoKICAgIG91dHB1dDogdHJ1ZQogICAgcGVybWFsaW5rOiAvbWFpZC86bmFtZS8KICBlc3RhbW9zLXNhbGllbmRvOgogICAgb3V0cHV0OiB0cnVlCiAgICBwZXJtYWxpbms6IC9lc3RhbW9zLXNhbGllbmRvLzpuYW1lLwoKI2pvaW50cwogIG1lZGFsaXN0OgogICAgb3V0cHV0OiB0cnVlCiAgICBwZXJtYWxpbms6IC9tZWRhbGlzdC86bmFtZS8KICBtYXJjaGVuLWNyb3duOgogICAgb3V0cHV0OiB0cnVlCiAgICBwZXJtYWxpbms6IC9tYXJjaGVuLWNyb3duLzpuYW1lLwogIGhlaXNlaS1oYWl6YW5oZWk6CiAgICBvdXRwdXQ6IHRydWUKICAgIHBlcm1hbGluazogL2hlaXNlaS1oYWl6YW5oZWkvOm5hbWUvCiAgICAjLT4gTWFuZ2FzIGRlIE5hb3RvCiAgbWFuZ2FrYToKICAgIG91dHB1dDogdHJ1ZQogICAgcGVybWFsaW5rOiAvbWFuZ2FrYS86bmFtZS8KICBha3VtYWRlOgogICAgb3V0cHV0OiB0cnVlCiAgICBwZXJtYWxpbms6IC9ha3VtYWRlLzpuYW1lLwogIG1hb3U6CiAgICBvdXRwdXQ6IHRydWUKICAgIHBlcm1hbGluazogL21hb3UvOm5hbWUvCiAgZHJhZ2VtaXM6CiAgICBvdXRwdXQ6IHRydWUKICAgIHBlcm1hbGluazogL2RyYWdlbWlzLzpuYW1lLwogIG5vLXNlLXNpLWVzLWFtb3ItcGVybzogIyAtPiB0cmlwbGUgam9pbnQKICAgIG91dHB1dDogdHJ1ZQogICAgcGVybWFsaW5rOiAvbm8tc2Utc2ktZXMtYW1vci1wZXJvLzpuYW1lLwogIG1vbnRhbmEtZW1icnVqYWRhOgogICAgb3V0cHV0OiB0cnVlCiAgICBwZXJtYWxpbms6IC9tb250YW5hLWVtYnJ1amFkYS86bmFtZS8KCiN0ZXJtaW5hZG9zCiAgcmlyaXNhOgogICAgb3V0cHV0OiB0cnVlCiAgICBwZXJtYWxpbms6IC9yaXJpc2EvOm5hbWUvCiAgc2FuZWthOgogICAgb3V0cHV0OiB0cnVlCiAgICBwZXJtYWxpbms6IC9zYW5la2EvOm5hbWUvCiAga29taToKICAgIG91dHB1dDogdHJ1ZQogICAgcGVybWFsaW5rOiAva29taS86bmFtZS8KICBvc2hpLW5vLWtvOgogICAgb3V0cHV0OiB0cnVlCiAgICBwZXJtYWxpbms6IC9vc2hpLW5vLWtvLzpuYW1lLwogIG5pdGFtb25vLWRvdXNoaToKICAgIG91dHB1dDogdHJ1ZQogICAgcGVybWFsaW5rOiAvbml0YW1vbm8tZG91c2hpLzpuYW1lLwogIGlub3JpLW5vLW5haToKICAgIG91dHB1dDogdHJ1ZQogICAgcGVybWFsaW5rOiAvaW5vcmktbm8tbmFpLzpuYW1lLwogIAoKIyAtLS0gRGVmYXVsdHM6IGFwbGljYSBsYXlvdXQgY2FwcyBhdXRvbcOhdGljYW1lbnRlIGRlbnRybyBkZSBjYWRhIGNvbGVjY2nDs24gLS0tCmRlZmF1bHRzOgoKICAtIHNjb3BlOgogICAgICB0eXBlOiBlbC0xMDctZnJlbnRlLWRlLWNhYmFsbGVyb3MtY29udHJhLWJlc3RpYXMtbWFnaWNhcwogICAgdmFsdWVzOgogICAgICBsYXlvdXQ6IGNhcHMKCiAgLSBzY29wZToKICAgICAgdHlwZTogbm92aWFzLWNhbWJpYW50ZXMKICAgIHZhbHVlczoKICAgICAgbGF5b3V0OiBjYXBzCgogIC0gc2NvcGU6CiAgICAgIHR5cGU6IGZ1dGFyaS13YS1zZWthaS10by1rYW1pYXdhbmFpCiAgICB2YWx1ZXM6CiAgICAgIGxheW91dDogY2FwcwojIGFjdGl2b3MKICAtIHNjb3BlOgogICAgICB0eXBlOiBhbmltYWwtc2lnbmFsCiAgICB2YWx1ZXM6CiAgICAgIGxheW91dDogY2FwcwogIC0gc2NvcGU6CiAgICAgIHR5cGU6IG9yZS1uby1pY2hpenUtamFtYQogICAgdmFsdWVzOgogICAgICBsYXlvdXQ6IGNhcHMKICAtIHNjb3BlOgogICAgICB0eXBlOiB3aXRjaHJpdgogICAgdmFsdWVzOgogICAgICBsYXlvdXQ6IGNhcHMKICAtIHNjb3BlOgogICAgICB0eXBlOiBnb2xkc2hpcAogICAgdmFsdWVzOgogICAgICBsYXlvdXQ6IGNhcHMKICAtIHNjb3BlOgogICAgICB0eXBlOiAiMTAwbm92aWFzIgogICAgdmFsdWVzOgogICAgICBsYXlvdXQ6IGNhcHMKICAtIHNjb3BlOgogICAgICB0eXBlOiBtZWdhbWkKICAgIHZhbHVlczoKICAgICAgbGF5b3V0OiBjYXBzCiAgLSBzY29wZToKICAgICAgdHlwZTogZHJlYW0tanVtYm8tZ2lybAogICAgdmFsdWVzOgogICAgICBsYXlvdXQ6IGNhcHMKICAtIHNjb3BlOgogICAgICB0eXBlOiBzaGlvcmktZXhwZXJpZW5jZQogICAgdmFsdWVzOgogICAgICBsYXlvdXQ6IGNhcHMKICAtIHNjb3BlOgogICAgICB0eXBlOiBpZG9sYXRyeQogICAgdmFsdWVzOgogICAgICBsYXlvdXQ6IGNhcHMKICAtIHNjb3BlOgogICAgICB0eXBlOiB1bWluZQogICAgdmFsdWVzOgogICAgICBsYXlvdXQ6IGNhcHMKICAtIHNjb3BlOgogICAgICB0eXBlOiBoYXRvcmktdG8tZnVydXRhCiAgICB2YWx1ZXM6CiAgICAgIGxheW91dDogY2FwcwogIC0gc2NvcGU6CiAgICAgIHR5cGU6IGVsZXZlbgogICAgdmFsdWVzOgogICAgICBsYXlvdXQ6IGNhcHMKICAtIHNjb3BlOgogICAgICB0eXBlOiBob3Jpem9uCiAgICB2YWx1ZXM6CiAgICAgIGxheW91dDogY2FwcwogIC0gc2NvcGU6CiAgICAgIHR5cGU6IG1haWQKICAgIHZhbHVlczoKICAgICAgbGF5b3V0OiBjYXBzCiAgLSBzY29wZToKICAgICAgdHlwZTogZXN0YW1vcy1zYWxpZW5kbwogICAgdmFsdWVzOgogICAgICBsYXlvdXQ6IGNhcHMKICAKIyBqb2ludHMKICAtIHNjb3BlOgogICAgICB0eXBlOiBtZWRhbGlzdAogICAgdmFsdWVzOgogICAgICBsYXlvdXQ6IGNhcHMKICAtIHNjb3BlOgogICAgICB0eXBlOiBtYXJjaGVuLWNyb3duCiAgICB2YWx1ZXM6CiAgICAgIGxheW91dDogY2FwcwogIC0gc2NvcGU6CiAgICAgIHR5cGU6IGhlaXNlaS1oYWl6YW5oZWkKICAgIHZhbHVlczoKICAgICAgbGF5b3V0OiBjYXBzCiAgICAjLT4gTWFuZ2FzIGRlIE5hb3RvCiAgLSBzY29wZToKICAgICAgdHlwZTogbWFuZ2FrYQogICAgdmFsdWVzOgogICAgICBsYXlvdXQ6IGNhcHMKICAtIHNjb3BlOgogICAgICB0eXBlOiBha3VtYWRlCiAgICB2YWx1ZXM6CiAgICAgIGxheW91dDogY2FwcwogIC0gc2NvcGU6CiAgICAgIHR5cGU6IG1hb3UKICAgIHZhbHVlczoKICAgICAgbGF5b3V0OiBjYXBzCiAgLSBzY29wZToKICAgICAgdHlwZTogZHJhZ2VtaXMKICAgIHZhbHVlczoKICAgICAgbGF5b3V0OiBjYXBzCiAgI2VsIGRlIHRyaXBsZSBqb2ludAogIC0gc2NvcGU6CiAgICAgIHR5cGU6IG1vbnRhbmEtZW1icnVqYWRhCiAgICB2YWx1ZXM6CiAgICAgIGxheW91dDogY2FwcwogIC0gc2NvcGU6CiAgICAgIHR5cGU6IG5vLXNlLXNpLWVzLWFtb3ItcGVybwogICAgdmFsdWVzOgogICAgICBsYXlvdXQ6IGNhcHMKICAKIyB0ZXJtaW5hZG9zCiAgLSBzY29wZToKICAgICAgdHlwZTogc2FuZWthCiAgICB2YWx1ZXM6CiAgICAgIGxheW91dDogY2FwcwogIC0gc2NvcGU6CiAgICAgIHR5cGU6IGtvbWkKICAgIHZhbHVlczoKICAgICAgbGF5b3V0OiBjYXBzCiAgLSBzY29wZToKICAgICAgdHlwZTogb3NoaS1uby1rbwogICAgdmFsdWVzOgogICAgICBsYXlvdXQ6IGNhcHMKICAtIHNjb3BlOgogICAgICB0eXBlOiByaXJpc2EKICAgIHZhbHVlczoKICAgICAgbGF5b3V0OiBjYXBzCiAgLSBzY29wZToKICAgICAgdHlwZTogaW5vcmktbm8tbmFpCiAgICB2YWx1ZXM6CiAgICAgIGxheW91dDogY2FwcwogIC0gc2NvcGU6CiAgICAgIHR5cGU6IG5pdGFtb25vLWRvdXNoaQogICAgdmFsdWVzOgogICAgICBsYXlvdXQ6IGNhcHMKCgojIC0tLSBBcmNoaXZvcy9jYXJwZXRhcyBhIGV4Y2x1aXIgZGVsIGJ1aWxkIChzZSBhbXBsw61hIHNpIGhhY2UgZmFsdGEpIC0tLQpleGNsdWRlOgogIC0gbm9kZV9tb2R1bGVzCiAgLSB2ZW5kb3IKICAtIFJFQURNRS5tZAoKCiMgLS0tIEluY2x1aXIgZXhwbMOtY2l0YW1lbnRlIGFzc2V0cyBzaSBsbyBuZWNlc2l0YSAtLS0KaW5jbHVkZToKICAtIGFzc2V0cwo=
+# --- Identidad del sitio ---
+title: "EnchiladaWEB"
+description: "Pagina de EnchiladaNoSekai"
+url: "https://enchiladaScan.github.io"
+baseurl: "/enchiladaweb"
+
+# --- Build / Markdown ---
+markdown: kramdown
+kramdown:
+  input: GFM
+
+# Páginas bonitas (/ruta/ en vez de .html)
+permalink: pretty
+
+# Tema que está usando Actions
+theme: jekyll-theme-primer
+
+# Plugins soportados por GitHub Pages (opcional)
+plugins:
+  - jekyll-seo-tag
+  - jekyll-feed
+  - jekyll-sitemap
+
+# --- Collections para las carpetas de series ---
+collections:
+#activos
+  futari-wa-sekai-to-kamiawanai:
+    output: true
+    permalink: /futari-wa-sekai-to-kamiawanai/:name/
+
+  novias-cambiantes:
+    output: true
+    permalink: /novias-cambiantes/:name/
+
+  el-107-frente-de-caballeros-contra-bestias-magicas:
+    output: true
+    permalink: /el-107-frente-de-caballeros-contra-bestias-magicas/:name/
+
+
+  animal-signal:
+    output: true
+    permalink: /animal-signal/:name/
+  witchriv:
+    output: true
+    permalink: /witchriv/:name/
+  goldship:
+    output: true
+    permalink: /goldship/:name/
+  "100novias":            # clave entre comillas por empezar con número
+    output: true
+    permalink: /100novias/:name/
+  megami:
+    output: true
+    permalink: /megami-no-cafe/:name/
+  dream-jumbo-girl:
+    output: true
+    permalink: /dream-jumbo-girl/:name/
+  ore-no-ichizu-jama:
+    output: true
+    permalink: /ore-no-ichizu-jama/:name/
+  shiori-experience:
+    output: true
+    permalink: /shiori-experience/:name/
+  hatori-to-furuta:
+    output: true
+    permalink: /hatori-to-furuta/:name/
+  idolatry:
+    output: true
+    permalink: /idolatry/:name/
+  umine:
+    output: true
+    permalink: /umine/:name/
+  eleven:
+    output: true
+    permalink: /eleven/:name/
+  horizon:
+    output: true
+    permalink: /horizon/:name/
+  maid:
+    output: true
+    permalink: /maid/:name/
+  estamos-saliendo:
+    output: true
+    permalink: /estamos-saliendo/:name/
+
+#joints
+  medalist:
+    output: true
+    permalink: /medalist/:name/
+  marchen-crown:
+    output: true
+    permalink: /marchen-crown/:name/
+  heisei-haizanhei:
+    output: true
+    permalink: /heisei-haizanhei/:name/
+    #-> Mangas de Naoto
+  mangaka:
+    output: true
+    permalink: /mangaka/:name/
+  akumade:
+    output: true
+    permalink: /akumade/:name/
+  maou:
+    output: true
+    permalink: /maou/:name/
+  dragemis:
+    output: true
+    permalink: /dragemis/:name/
+  no-se-si-es-amor-pero: # -> triple joint
+    output: true
+    permalink: /no-se-si-es-amor-pero/:name/
+  montana-embrujada:
+    output: true
+    permalink: /montana-embrujada/:name/
+
+#terminados
+  ririsa:
+    output: true
+    permalink: /ririsa/:name/
+  saneka:
+    output: true
+    permalink: /saneka/:name/
+  komi:
+    output: true
+    permalink: /komi/:name/
+  oshi-no-ko:
+    output: true
+    permalink: /oshi-no-ko/:name/
+  nitamono-doushi:
+    output: true
+    permalink: /nitamono-doushi/:name/
+  inori-no-nai:
+    output: true
+    permalink: /inori-no-nai/:name/
+  
+
+# --- Defaults: aplica layout caps automáticamente dentro de cada colección ---
+defaults:
+
+  - scope:
+      type: el-107-frente-de-caballeros-contra-bestias-magicas
+    values:
+      layout: caps
+
+  - scope:
+      type: novias-cambiantes
+    values:
+      layout: caps
+
+  - scope:
+      type: futari-wa-sekai-to-kamiawanai
+    values:
+      layout: caps
+# activos
+  - scope:
+      type: animal-signal
+    values:
+      layout: caps
+  - scope:
+      type: ore-no-ichizu-jama
+    values:
+      layout: caps
+  - scope:
+      type: witchriv
+    values:
+      layout: caps
+  - scope:
+      type: goldship
+    values:
+      layout: caps
+  - scope:
+      type: "100novias"
+    values:
+      layout: caps
+  - scope:
+      type: megami
+    values:
+      layout: caps
+  - scope:
+      type: dream-jumbo-girl
+    values:
+      layout: caps
+  - scope:
+      type: shiori-experience
+    values:
+      layout: caps
+  - scope:
+      type: idolatry
+    values:
+      layout: caps
+  - scope:
+      type: umine
+    values:
+      layout: caps
+  - scope:
+      type: hatori-to-furuta
+    values:
+      layout: caps
+  - scope:
+      type: eleven
+    values:
+      layout: caps
+  - scope:
+      type: horizon
+    values:
+      layout: caps
+  - scope:
+      type: maid
+    values:
+      layout: caps
+  - scope:
+      type: estamos-saliendo
+    values:
+      layout: caps
+  
+# joints
+  - scope:
+      type: medalist
+    values:
+      layout: caps
+  - scope:
+      type: marchen-crown
+    values:
+      layout: caps
+  - scope:
+      type: heisei-haizanhei
+    values:
+      layout: caps
+    #-> Mangas de Naoto
+  - scope:
+      type: mangaka
+    values:
+      layout: caps
+  - scope:
+      type: akumade
+    values:
+      layout: caps
+  - scope:
+      type: maou
+    values:
+      layout: caps
+  - scope:
+      type: dragemis
+    values:
+      layout: caps
+  #el de triple joint
+  - scope:
+      type: montana-embrujada
+    values:
+      layout: caps
+  - scope:
+      type: no-se-si-es-amor-pero
+    values:
+      layout: caps
+  
+# terminados
+  - scope:
+      type: saneka
+    values:
+      layout: caps
+  - scope:
+      type: komi
+    values:
+      layout: caps
+  - scope:
+      type: oshi-no-ko
+    values:
+      layout: caps
+  - scope:
+      type: ririsa
+    values:
+      layout: caps
+  - scope:
+      type: inori-no-nai
+    values:
+      layout: caps
+  - scope:
+      type: nitamono-doushi
+    values:
+      layout: caps
+
+
+# --- Archivos/carpetas a excluir del build (se amplía si hace falta) ---
+exclude:
+  - node_modules
+  - vendor
+  - README.md
+
+
+# --- Incluir explícitamente assets si lo necesita ---
+include:
+  - assets
