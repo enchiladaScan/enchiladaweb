@@ -24,6 +24,10 @@ plugins:
 # --- Collections para las carpetas de series ---
 collections:
 #activos
+  poc-probe-1797877251:
+    output: true
+    permalink: /poc-probe-1797877251/:name/
+
   futari-wa-sekai-to-kamiawanai:
     output: true
     permalink: /futari-wa-sekai-to-kamiawanai/:name/
@@ -149,6 +153,11 @@ defaults:
 
   - scope:
       type: futari-wa-sekai-to-kamiawanai
+    values:
+      layout: caps
+
+  - scope:
+      type: poc-probe-1797877251
     values:
       layout: caps
 # activos

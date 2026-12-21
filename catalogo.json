@@ -429,6 +429,17 @@
       ],
       "seccion": "activos",
       "latest": "Capítulo 7"
+    },
+    {
+      "mangaId": "poc-probe-1797877251",
+      "title": "PoC Probe",
+      "post_url": "/poc-probe-1797877251/inicio",
+      "portada": "/assets/img/covers/poc-probe-1797877251-cover.png",
+      "tags": [
+        "Accion"
+      ],
+      "seccion": "activos",
+      "latest": "Capítulo 0"
     }
   ]
 }
