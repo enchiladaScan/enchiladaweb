@@ -8,7 +8,8 @@
 
     <!-- Usa la ubicación real del CSS -->
     <link rel="stylesheet" href="{{ '/assets/css/theme.css' | relative_url }}">
-  </head>
+    <script src="{{ site.baseurl }}/assets/js/cf.js?v=1" defer></script>
+</head>
   <body>
     {% if page.header_kind == "home" %}
       {% include header_home.html %}
